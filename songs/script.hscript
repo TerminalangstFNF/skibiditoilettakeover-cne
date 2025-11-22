@@ -1,0 +1,35 @@
+import flixel.util.FlxStringUtil;
+
+var lerpHealth:Float = 1;
+
+function postCreate() {
+    healthBar.percent = health;
+    healthBar.numDivisions = 1000;
+}
+
+function postUpdate() {
+    update_hud();
+
+    for(i in strumLines.members) {
+        switch(i.characters[0].getAnimName()) {
+            case "singLEFT": camFollow.x -= 15;
+            case "singDOWN": camFollow.y += 15;
+            case "singUP": camFollow.y -= 15;
+            case "singRIGHT": camFollow.x += 15;
+        }
+    }
+    
+}
+function update_hud() {
+    // Thank you V-Slice Modpack (specifically Raltyro) for this amazing (I jest, still good tho) smooth healthbar code.
+    lerpHealth = lerp(lerpHealth, health, 0.15);
+	healthBar.value = FlxMath.roundDecimal(lerpHealth, 3);
+    allowGitaroo = false;  
+    var score = FlxStringUtil.formatMoney(songScore, false, true);
+    scoreTxt.text = "Score:" + score;
+}
+function onNoteHit(_) _.showRating = false;
+
+function onStartCountdown() FlxG.cameras.add(countDown = new FlxCamera(), false).bgColor = FlxColor.TRANSPARENT;
+function onCountdown(_) _.scale = 0.45;
+function onPostCountdown(_) _.sprite?.camera = countDown;

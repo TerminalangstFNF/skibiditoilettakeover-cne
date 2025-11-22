@@ -1,0 +1,18 @@
+function postCreate() {
+    camHUD.alpha = 0;
+    camGame.fade(FlxColor.BLACK, 0, false);
+    camZooming = true;
+}
+
+function stepHit() {
+    switch(curStep) {
+        case 64: camGame.fade(FlxColor.BLACK, 1, true);
+        case 120: defaultCamZoom = 1.2;
+        case 128: FlxTween.tween(camHUD, {alpha: 1}, .2);
+        case 384 | 456: defaultCamZoom = 1.35;
+        case 392 | 448: defaultCamZoom = .95;
+        case 400 | 464:
+            defaultCamZoom = 1.2;
+            camGame.flash(FlxColor.WHITE, 0.62);
+    }
+}

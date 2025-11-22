@@ -1,0 +1,7 @@
+function create() {
+    defaultCamZoom = .9;
+
+    boyfriend.alpha = 0;
+    dad.x = boyfriend.x = 120;
+    insert(members.indexOf(dad), bg = new FunkinSprite(-400).loadSprite(Paths.image('bafroom')));
+}

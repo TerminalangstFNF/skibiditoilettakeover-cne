@@ -1,0 +1,1 @@
+function postCreate() versionText.text = "\n" + Flags.VERSION_MESSAGE + "\n[TAB] Open Mods Menu";

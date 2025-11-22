@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#375D5E",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"hard"
+	],
+	"icon": "skibidi",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Porcelain",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 145
+}

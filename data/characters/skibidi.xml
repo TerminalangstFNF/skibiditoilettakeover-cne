@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="skibidi_male07" isPlayer="false" icon="skibidi" scale="0.85" camx="-150" color="#375D5E">
+	<anim name="idle" anim="idle"/>
+	<anim name="singLEFT" anim="left0"/>
+	<anim name="singDOWN" anim="down0"/>
+	<anim name="singUP" anim="up0"/>
+	<anim name="singRIGHT" anim="right0"/>
+	<anim name="enter" anim="enter0"/>
+    <anim name="flush" anim="flush0"/>
+    <anim name="empty" anim="empty0" loop="true"/>
+</character>
