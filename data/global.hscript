@@ -1,3 +1,1 @@
-function new() {
-    Flags.VERSION_MESSAGE += "\nFNF Skibidi Toilet Takeover";
-}
+function new() Flags.VERSION_MESSAGE += "\nFNF Skibidi Toilet Takeover";
